@@ -1,0 +1,472 @@
+{
+  "created_at": "2026-12-07T09:26:43.666304Z",
+  "updated_at": "2026-12-07T09:26:55.693520Z",
+  "created_by": "kiranreddy@local.dev",
+  "updated_by": "kiranreddy@local.dev",
+  "is_deleted": false,
+  "deleted_by": null,
+  "tenant_id": 1,
+  "flow_id": 4,
+  "flow_name": "dbing3_64",
+  "flow_key": "dbing3_64",
+  "recipient_email": {},
+  "notes": null,
+  "tags": null,
+  "status": "active",
+  "bh_project_name": "demo_proj1",
+  "bh_project_id": 2,
+  "alert_settings": {
+    "on_job_start": false,
+    "on_job_failure": false,
+    "on_job_success": false,
+    "long_running": false
+  },
+  "_graph": {
+    "root": {
+      "model": "Flow",
+      "pk": 4
+    },
+    "nodes": [
+      {
+        "model": "Flow",
+        "pk": 4,
+        "data": {
+          "flow_id": 4,
+          "flow_name": "dbing3_64",
+          "flow_key": "dbing3_64",
+          "bh_project_id": 2,
+          "recipient_email": {},
+          "notes": null,
+          "tags": null,
+          "status": "active",
+          "alert_settings": {
+            "on_job_start": false,
+            "on_job_failure": false,
+            "on_job_success": false,
+            "long_running": false
+          },
+          "bh_bundle_id": null,
+          "tenant_id": 1,
+          "is_deleted": false,
+          "deleted_by": null
+        }
+      },
+      {
+        "model": "FlowPipelineMapping",
+        "pk": 6,
+        "data": {
+          "flow_pipeline_mapping_id": 6,
+          "flow_id": 4,
+          "pipeline_id": 158,
+          "tenant_id": 1,
+          "is_deleted": false,
+          "deleted_by": null
+        }
+      },
+      {
+        "model": "FlowParameter",
+        "pk": 43,
+        "data": {
+          "flow_parameter_id": 43,
+          "flow_id": 4,
+          "parameter_name": "watermark_enabled",
+          "parameter_value": false,
+          "parameter_type": "USER",
+          "tenant_id": 1,
+          "is_deleted": false,
+          "deleted_by": null
+        }
+      },
+      {
+        "model": "FlowParameter",
+        "pk": 45,
+        "data": {
+          "flow_parameter_id": 45,
+          "flow_id": 4,
+          "parameter_name": "pipelines",
+          "parameter_value": "[{\"id\": 158, \"name\": \"customers_64\", \"pipeline_name\": \"customers_64\"}]",
+          "parameter_type": "USER",
+          "tenant_id": 1,
+          "is_deleted": false,
+          "deleted_by": null
+        }
+      },
+      {
+        "model": "FlowParameter",
+        "pk": 42,
+        "data": {
+          "flow_parameter_id": 42,
+          "flow_id": 4,
+          "parameter_name": "parallelization_factor",
+          "parameter_value": 1,
+          "parameter_type": "USER",
+          "tenant_id": 1,
+          "is_deleted": false,
+          "deleted_by": null
+        }
+      },
+      {
+        "model": "FlowParameter",
+        "pk": 48,
+        "data": {
+          "flow_parameter_id": 48,
+          "flow_id": 4,
+          "parameter_name": "input_key",
+          "parameter_value": "public.customers",
+          "parameter_type": "USER",
+          "tenant_id": 1,
+          "is_deleted": false,
+          "deleted_by": null
+        }
+      },
+      {
+        "model": "FlowParameter",
+        "pk": 44,
+        "data": {
+          "flow_parameter_id": 44,
+          "flow_id": 4,
+          "parameter_name": "incremental_operator",
+          "parameter_value": ">",
+          "parameter_type": "USER",
+          "tenant_id": 1,
+          "is_deleted": false,
+          "deleted_by": null
+        }
+      },
+      {
+        "model": "FlowParameter",
+        "pk": 51,
+        "data": {
+          "flow_parameter_id": 51,
+          "flow_id": 4,
+          "parameter_name": "feed_name",
+          "parameter_value": "dbing3",
+          "parameter_type": "USER",
+          "tenant_id": 1,
+          "is_deleted": false,
+          "deleted_by": null
+        }
+      },
+      {
+        "model": "FlowParameter",
+        "pk": 41,
+        "data": {
+          "flow_parameter_id": 41,
+          "flow_id": 4,
+          "parameter_name": "execute_in_parallel",
+          "parameter_value": false,
+          "parameter_type": "USER",
+          "tenant_id": 1,
+          "is_deleted": false,
+          "deleted_by": null
+        }
+      },
+      {
+        "model": "FlowParameter",
+        "pk": 50,
+        "data": {
+          "flow_parameter_id": 50,
+          "flow_id": 4,
+          "parameter_name": "control_schema",
+          "parameter_value": "control",
+          "parameter_type": "USER",
+          "tenant_id": 1,
+          "is_deleted": false,
+          "deleted_by": null
+        }
+      },
+      {
+        "model": "FlowParameter",
+        "pk": 49,
+        "data": {
+          "flow_parameter_id": 49,
+          "flow_id": 4,
+          "parameter_name": "control_catalog",
+          "parameter_value": "main",
+          "parameter_type": "USER",
+          "tenant_id": 1,
+          "is_deleted": false,
+          "deleted_by": null
+        }
+      },
+      {
+        "model": "FlowParameter",
+        "pk": 53,
+        "data": {
+          "flow_parameter_id": 53,
+          "flow_id": 4,
+          "parameter_name": "compute_type",
+          "parameter_value": "DATABRICKS_CLUSTER",
+          "parameter_type": "USER",
+          "tenant_id": 1,
+          "is_deleted": false,
+          "deleted_by": null
+        }
+      },
+      {
+        "model": "FlowParameter",
+        "pk": 52,
+        "data": {
+          "flow_parameter_id": 52,
+          "flow_id": 4,
+          "parameter_name": "compute_config_id",
+          "parameter_value": 3,
+          "parameter_type": "USER",
+          "tenant_id": 1,
+          "is_deleted": false,
+          "deleted_by": null
+        }
+      },
+      {
+        "model": "FlowParameter",
+        "pk": 46,
+        "data": {
+          "flow_parameter_id": 46,
+          "flow_id": 4,
+          "parameter_name": "cloud_type",
+          "parameter_value": "databricks",
+          "parameter_type": "USER",
+          "tenant_id": 1,
+          "is_deleted": false,
+          "deleted_by": null
+        }
+      },
+      {
+        "model": "FlowParameter",
+        "pk": 47,
+        "data": {
+          "flow_parameter_id": 47,
+          "flow_id": 4,
+          "parameter_name": "airflow_connection_id",
+          "parameter_value": "databricks_default",
+          "parameter_type": "USER",
+          "tenant_id": 1,
+          "is_deleted": false,
+          "deleted_by": null
+        }
+      },
+      {
+        "model": "FlowDefinition",
+        "pk": 4,
+        "data": {
+          "flow_definition_id": 4,
+          "flow_id": 4,
+          "flow_json": {
+            "flowJson": {
+              "$schema": "https://json-schema.org/draft-07/schema#",
+              "name": "dbing3_64",
+              "flow_name": "dbing3_64",
+              "flow_id": 4,
+              "flow_key": "dbing3_64",
+              "flow_type": "DATA_PIPELINE",
+              "description": "dbing3",
+              "version": "1.0.0",
+              "project_id": 2,
+              "project_name": "demo_proj1",
+              "cron_expression": null,
+              "tenant_id": 1,
+              "flow_tags": [
+                {
+                  "key": "environment",
+                  "value": "dev"
+                }
+              ],
+              "parameters": [
+                {
+                  "key": "airflow_connection_id",
+                  "value": "databricks_default"
+                },
+                {
+                  "key": "cloud_type",
+                  "value": "databricks"
+                },
+                {
+                  "key": "compute_config_id",
+                  "value": 3
+                },
+                {
+                  "key": "compute_type",
+                  "value": "DATABRICKS_CLUSTER"
+                },
+                {
+                  "key": "control_catalog",
+                  "value": "main"
+                },
+                {
+                  "key": "control_schema",
+                  "value": "control"
+                },
+                {
+                  "key": "execute_in_parallel",
+                  "value": false
+                },
+                {
+                  "key": "feed_name",
+                  "value": "dbing3"
+                },
+                {
+                  "key": "incremental_operator",
+                  "value": ">"
+                },
+                {
+                  "key": "input_key",
+                  "value": "public.customers"
+                },
+                {
+                  "key": "parallelization_factor",
+                  "value": 1
+                },
+                {
+                  "key": "pipelines",
+                  "value": "[{\"id\": 158, \"name\": \"customers_64\", \"pipeline_name\": \"customers_64\"}]"
+                },
+                {
+                  "key": "watermark_enabled",
+                  "value": false
+                }
+              ],
+              "tasks": [
+                {
+                  "task_id": "prepare_db_ingest",
+                  "type": "PrepareDbIngest",
+                  "depends_on": [],
+                  "feed_name": "dbing3",
+                  "input_key": "public.customers",
+                  "watermark_enabled": false,
+                  "timestamp_column": "<<timestamp_column>>",
+                  "incremental_operator": ">",
+                  "control_catalog": "main",
+                  "control_schema": "control",
+                  "cloud_type": "databricks"
+                },
+                {
+                  "task_id": "run_pipelines",
+                  "type": "SubmitMultipleJobs",
+                  "depends_on": [
+                    "prepare_db_ingest"
+                  ],
+                  "compute_id": "<<compute_id>>",
+                  "cloud_type": "databricks",
+                  "compute_type": "DATABRICKS_CLUSTER",
+                  "airflow_connection_id": "databricks_default",
+                  "pipelines": [
+                    {
+                      "id": 158,
+                      "name": "customers_64",
+                      "pipeline_name": "customers_64"
+                    }
+                  ],
+                  "execute_in_parallel": false,
+                  "parallelization_factor": 1,
+                  "valid_files": "<<valid_files>>",
+                  "batch_id": "{{ task_instance.xcom_pull(task_ids='prepare_db_ingest', key='batch_id') }}",
+                  "compute_config_id": 3,
+                  "compute_config": {
+                    "compute_config_id": 3,
+                    "compute_config_name": "config_2",
+                    "compute_type": "DATABRICKS_CLUSTER",
+                    "bh_env_id": 3,
+                    "compute_config": {
+                      "cluster_name": "config_2",
+                      "spark_version": "15.4.x-scala2.12",
+                      "node_type_id": "Standard_D16ds_v5",
+                      "num_workers": 0,
+                      "autoscale": null,
+                      "driver_node_type_id": null,
+                      "runtime_engine": null,
+                      "data_security_mode": "SINGLE_USER",
+                      "single_user_name": "sathish@bighammer.ai",
+                      "policy_id": null,
+                      "apply_policy_default_values": true,
+                      "idempotency_token": null,
+                      "aws_attributes": null,
+                      "azure_attributes": null,
+                      "gcp_attributes": null,
+                      "single_node": true,
+                      "autotermination_minutes": null,
+                      "pool_enabled": false,
+                      "pool_max_size": 2,
+                      "pool_max_concurrent_leases": 1,
+                      "pool_lease_ttl_minutes": 30,
+                      "pool_heartbeat_interval_seconds": 120,
+                      "pool_starting_timeout_minutes": 30,
+                      "pool_acquire_wait_seconds": 300,
+                      "enable_elastic_disk": true,
+                      "spark_conf": {},
+                      "spark_env_vars": {},
+                      "custom_tags": {},
+                      "cluster_log_conf": null,
+                      "init_scripts": [
+                        "/Workspace/Shared/dev-utils/scripts/databricks_grpc_server.sh"
+                      ],
+                      "libraries": [],
+                      "databricks_region": null,
+                      "bh_tags": [],
+                      "spark_custom_listener": {
+                        "enabled": false,
+                        "output_base": "",
+                        "openlineage_enabled": true,
+                        "adaptive_enabled": true,
+                        "analyze_on_cluster": true,
+                        "python_executable": "/databricks/python3/bin/python3",
+                        "init_script": "/Workspace/Shared/dev-utils/scripts/install-plan-listener.sh",
+                        "blob_secrets_scope": null
+                      }
+                    }
+                  }
+                },
+                {
+                  "task_id": "finalize_db_ingest",
+                  "type": "FinalizeDbIngest",
+                  "depends_on": [
+                    "run_pipelines"
+                  ],
+                  "feed_name": "dbing3",
+                  "input_key": "public.customers",
+                  "batch_id": "{{ task_instance.xcom_pull(task_ids='prepare_db_ingest', key='batch_id') }}",
+                  "watermark_enabled": false,
+                  "new_watermark_ts": "<<new_watermark_ts>>",
+                  "control_catalog": "main",
+                  "control_schema": "control",
+                  "cloud_type": "databricks"
+                }
+              ],
+              "bh_environment_id": 3,
+              "ingestion_group_id": 64,
+              "bh_project_id": 2,
+              "bh_environment_name": "env_databricks",
+              "cloud_provider": "databricks",
+              "vault_url": "https://bh-dev-westus3-kv-key.vault.azure.net/",
+              "bh_kc_secret_url": "bh-dev-westus3-kv-key-scope/bh-app-kiranreddy-databricks-keycloak-3-v1-secrets",
+              "cloud_type": "databricks",
+              "customer_root_base": "/Workspace/Shared/codespace",
+              "pipelines_base_path": "/Workspace/Shared/codespace/pipelines",
+              "runtime_params_base_path": "/Workspace/Shared/runtime_params"
+            }
+          },
+          "schema_id": null,
+          "tenant_id": 1,
+          "is_deleted": false,
+          "deleted_by": null
+        }
+      },
+      {
+        "model": "FlowDeployment",
+        "pk": 4,
+        "data": {
+          "flow_deployment_id": 4,
+          "flow_id": 4,
+          "bh_env_id": 3,
+          "bh_airflow_id": null,
+          "flow_version_id": null,
+          "schema_id": null,
+          "cron_expression": null,
+          "last_deployed_at": null,
+          "tenant_id": 1,
+          "is_deleted": false,
+          "deleted_by": null
+        }
+      }
+    ]
+  }
+}
