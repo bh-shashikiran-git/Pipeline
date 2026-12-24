@@ -51,7 +51,7 @@ with DAG(
             'bh_project_id': 3,
             'project_name': 'kiran_aws_proj',
             'flow_tags': [{'key': 'environment', 'value': 'dev'}],
-            'flow_type': 'INGESTION',
+            'flow_type': 'DATA_PIPELINE',
             'tenant_id': 5,
             'flow_status': 'In Progress',
         }
@@ -114,7 +114,7 @@ with DAG(
     _acquire_params = {
         "compute_config_id": 8,
         "airflow_connection_id": "aws_default",
-        "ingestion_group_id": None,
+        "ingestion_group_id": 84,
         "flow_id": 7,
         "pool_namespace": "default"
     }
@@ -152,7 +152,7 @@ with DAG(
         },
         "pool_enabled": True,
         "airflow_connection_id": "aws_default",
-        "ingestion_group_id": None,
+        "ingestion_group_id": 84,
         "flow_id": 7,
         "pipeline_id": 186,
         "pipeline_name": "explicit_soft_delete_day1_84",
@@ -456,7 +456,7 @@ with DAG(
 
     _release_params = {
         "compute_task_id": "create_compute",
-        "ingestion_group_id": None,
+        "ingestion_group_id": 84,
         "flow_id": 7
     }
     delete_compute = PythonOperator(
